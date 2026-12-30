@@ -1987,10 +1987,10 @@ document.addEventListener('keydown', function(event) {
       <h3>About Us</h3>
       <p>Khan Jan Seva Kendra आपकी सेवा में 2018 से कार्यरत है। हम सभी प्रकार की सरकारी सेवाएं प्रदान करते हैं।</p>
       <div class="social-links">
-        <a href="#"><i class="fab fa-facebook-f"></i></a>
-        <a href="#"><i class="fab fa-twitter"></i></a>
-        <a href="#"><i class="fab fa-instagram"></i></a>
-        <a href="#"><i class="fab fa-whatsapp"></i></a>
+        <a href="tel:+917459064328" title="Call karein: 7459064328" aria-label="Call Khan Jan Seva Kendra"><i class="fas fa-phone"></i></a>
+        <a href="https://www.youtube.com/@khanjansevakendra-basti" target="_blank" rel="noopener" title="YouTube: @khanjansevakendra-basti" aria-label="YouTube channel"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.instagram.com/khan.jan.seva.kendra/" target="_blank" rel="noopener" title="Instagram: @khan.jan.seva.kendra" aria-label="Instagram profile"><i class="fab fa-instagram"></i></a>
+        <a href="https://wa.me/917459064328" target="_blank" rel="noopener" title="WhatsApp: 7459064328" aria-label="WhatsApp par message karein"><i class="fab fa-whatsapp"></i></a>
       </div>
     </div>
 
@@ -2013,8 +2013,8 @@ document.addEventListener('keydown', function(event) {
     <div class="footer-section">
       <h3>Contact Info</h3>
       <p><i class="fas fa-map-marker-alt"></i> District Hospital Gate No. 3, Basti, UP</p>
-      <p><i class="fas fa-phone"></i> +91-7459064328</p>
-      <p><i class="fas fa-envelope"></i> alerts@khanjansevakendra.shop</p>
+      <p><i class="fas fa-phone"></i> <a href="tel:+917459064328" style="color:inherit;text-decoration:none">+91-7459064328</a></p>
+      <p><i class="fas fa-envelope"></i> <a href="mailto:alerts@khanjansevakendra.shop" style="color:inherit;text-decoration:none">alerts@khanjansevakendra.shop</a></p>
       <p><i class="fas fa-clock"></i> Mon-Sat: 9AM - 6PM</p>
     </div>
   </div>
@@ -2232,16 +2232,44 @@ window.onload = function() {
 </div>
 
 
-<!-- Social Links: Instagram / YouTube / WhatsApp Channel -->
-<section style="background:linear-gradient(135deg,#0b2a5b,#123f7b);color:#fff;text-align:center;padding:28px 16px;margin-top:24px">
-  <h2 style="margin:0 0 8px;font-size:24px">हमसे जुड़िए</h2>
-  <p style="margin:0 0 18px;opacity:.92">रोज़ नई भर्ती, सरकारी योजना और एडमिट कार्ड की जानकारी सबसे पहले पाएं</p>
-  <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
-    <a href="https://www.instagram.com/khan.jan.seva.kendra/" target="_blank" rel="noopener" style="background:#e1306c;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px">📸 Instagram: @khan.jan.seva.kendra</a>
-    <a href="https://www.youtube.com/@khanjansevakendra-basti" target="_blank" rel="noopener" style="background:#ff0000;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px">▶️ YouTube: @khanjansevakendra-basti</a>
-    <a href="https://whatsapp.com/channel/0029VbCW6q55kg7FI9d8Kw36" target="_blank" rel="noopener" style="background:#25d366;color:#fff;text-decoration:none;font-weight:700;padding:12px 20px;border-radius:999px">💬 WhatsApp Channel: Khan Jan Seva Kendra</a>
+<!-- Social Links: Instagram / YouTube / WhatsApp Channel (premium) -->
+<style>
+  .kjs-connect{box-sizing:border-box;max-width:1100px;margin:28px auto;padding:40px 22px 34px;border-radius:24px;background:linear-gradient(135deg,#071a3d 0%,#0b2a5b 45%,#3b1470 100%);color:#fff;text-align:center;box-shadow:0 18px 45px rgba(7,26,61,.45),inset 0 1px 0 rgba(255,255,255,.14);overflow:hidden}
+  .kjs-connect *{box-sizing:border-box}
+  .kjs-connect h2{margin:0 0 10px;font-size:clamp(28px,5vw,40px);font-weight:800;letter-spacing:.3px;text-shadow:0 2px 14px rgba(0,0,0,.35)}
+  .kjs-connect .kjs-sub{margin:0 auto 26px;max-width:640px;font-size:clamp(15px,2.6vw,18px);line-height:1.55;opacity:.93}
+  .kjs-connect .kjs-cards{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+  .kjs-connect .kjs-card{flex:1 1 240px;max-width:330px;min-width:0;display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:18px;color:#fff;text-decoration:none;text-align:left;border:1px solid rgba(255,255,255,.22);box-shadow:0 10px 26px rgba(0,0,0,.32);transition:transform .25s ease,box-shadow .25s ease}
+  .kjs-connect .kjs-card:hover{transform:translateY(-5px);box-shadow:0 18px 36px rgba(0,0,0,.42)}
+  .kjs-connect .kjs-card i{font-size:30px;flex:0 0 auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.35))}
+  .kjs-connect .kjs-card .kjs-name{display:block;font-size:18px;font-weight:800;line-height:1.25}
+  .kjs-connect .kjs-card .kjs-handle{display:block;font-size:14px;opacity:.94;line-height:1.35;overflow-wrap:anywhere}
+  .kjs-connect .kjs-insta{background:linear-gradient(45deg,#f9ce34,#ee2a7b 55%,#6228d7)}
+  .kjs-connect .kjs-yt{background:linear-gradient(135deg,#ff2b2b,#c40000)}
+  .kjs-connect .kjs-wa{background:linear-gradient(135deg,#2ee06f,#128c4a)}
+  .kjs-connect .kjs-shop{margin:26px 0 0;font-size:15px;line-height:1.6;opacity:.95;overflow-wrap:anywhere}
+  .kjs-connect .kjs-shop a{color:#ffd76a;font-weight:800;text-decoration:none}
+  .kjs-connect .kjs-shop a:hover{text-decoration:underline}
+  @media (max-width:560px){.kjs-connect{margin:20px 12px;padding:30px 16px 26px;border-radius:20px}.kjs-connect .kjs-card{flex:1 1 100%;max-width:100%}}
+</style>
+<section class="kjs-connect">
+  <h2>हमसे जुड़िए</h2>
+  <p class="kjs-sub">रोज़ नई भर्ती, सरकारी योजना और एडमिट कार्ड की जानकारी सबसे पहले पाएं</p>
+  <div class="kjs-cards">
+    <a class="kjs-card kjs-insta" href="https://www.instagram.com/khan.jan.seva.kendra/" target="_blank" rel="noopener" title="Instagram: @khan.jan.seva.kendra">
+      <i class="fab fa-instagram"></i>
+      <span><span class="kjs-name">Instagram</span><span class="kjs-handle">@khan.jan.seva.kendra</span></span>
+    </a>
+    <a class="kjs-card kjs-yt" href="https://www.youtube.com/@khanjansevakendra-basti" target="_blank" rel="noopener" title="YouTube: @khanjansevakendra-basti">
+      <i class="fab fa-youtube"></i>
+      <span><span class="kjs-name">YouTube</span><span class="kjs-handle">@khanjansevakendra-basti</span></span>
+    </a>
+    <a class="kjs-card kjs-wa" href="https://whatsapp.com/channel/0029VbCW6q55kg7FI9d8Kw36" target="_blank" rel="noopener" title="WhatsApp Channel: Khan Jan Seva Kendra">
+      <i class="fab fa-whatsapp"></i>
+      <span><span class="kjs-name">WhatsApp Channel</span><span class="kjs-handle">Khan Jan Seva Kendra</span></span>
+    </a>
   </div>
-  <p style="margin:16px 0 0;opacity:.92">🏪 Khan Jan Seva Kendra, District Hospital Gate No-3 &nbsp;|&nbsp; 📞 Mobile/WhatsApp: 7459064328</p>
+  <p class="kjs-shop">🏪 Khan Jan Seva Kendra, District Hospital Gate No-3<br>📞 Mobile/WhatsApp: <a href="tel:+917459064328">7459064328</a></p>
 </section>
 
 <!-- Video Popup -->
